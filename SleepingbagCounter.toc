@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Sleeping Bag Counter
+## Notes: Counts down how long to stay in a Cozy Sleeping Bag to reach 3 Well-Rested stacks, or to refresh them.
+## Author: SleepingbagCounter
+## Version: 1.0.0
+## SavedVariables: SleepingBagCounterDB
+
+SleepingbagCounter.lua
